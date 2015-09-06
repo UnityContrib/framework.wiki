@@ -56,7 +56,10 @@ This is the length of the diagonal that defines the square surrounding the playe
 #### int maxColliders
 
 This number represents the maximum number of colliders this component is allowed to create. If you have multiple instances of this component each component may create this number of colliders. 
-Transform player The transform that the colliders must follow around. 
+
+#### Transform player
+
+The transform that the colliders must follow around. 
   
 ## Changes  
 
