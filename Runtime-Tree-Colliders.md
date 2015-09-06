@@ -122,6 +122,6 @@ A: Possibly, I don't know. The physics engine in Unity 5 will be updated so ther
 
 A: The game object containing the collider for a tree also has a "TreeInstanceInfo" component. This component stores a reference to the tree instance the collider is representing and a reference to the terrain. So when using OnCollisionEnter/Stay/Leave or raycasting you will get a reference to the game object and then you will be able to get the instance of the "TreeInstanceInfo" component. Have a look at Reposition.cs located in the Example folder to see an example.  
 
-Links
+## Links
   
 YouTube: https://www.youtube.com/playlist?list=PLNiMb6r5cNRNFfH0dIDC2mq1Kp7sFrPiD 
