@@ -32,8 +32,8 @@ Before you can start using this component you must have a terrain in your scene.
 1. Make sure that the "Create Tree Collider" checkbox of the "Terrain Collider" component is not checked.
 2. Add "Runtime Tree Colliders" component using "Add Component" button, by dragging the component onto the terrain or by using the menu "Component->Physics->Runtime Tree Colliders".
 3. Assign "Player" field to the transform that the colliders must follow around.
-4. Configure "Diagonal Length" and "Max Colliders" if needed. 5.
-Run the game.
+4. Configure "Diagonal Length" and "Max Colliders" if needed.
+5. Run the game.
 
 ## API  
 
