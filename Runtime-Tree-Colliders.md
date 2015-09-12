@@ -114,9 +114,9 @@ A: This scenario is not supported very well. You can add multiple instances of t
 
 A: No 
 
-### Q: Will it work with Speedtrees in Unity 5?
+### Q: Will it work with Speedtrees?
 
-A: Possibly, I don't know. The physics engine in Unity 5 will be updated so there might not even be a need for this component when Unity 5 arrives. Time will tell. 
+A: Yes
 
 ### Q: How do I know which tree the player collided with?
 
